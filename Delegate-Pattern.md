@@ -1,0 +1,1 @@
+https://duwjdtn11.tistory.com/453#:~:text=Delegate%20는%20%27위임하다%27%2C,하는%20행위를%20의미한다.
